@@ -1,7 +1,7 @@
 +++
 title = "VisionQuest"
 date = "2026-11-28T11:24:52-03:00"
-draft = true
+draft = false
 tags = ["review", "series", "disney-plus"]
 images = ["visionquest.webp"]
 description = "VisionQuest é uma conversa de bar entre IAs sobre o que nos torna mais humanos"
