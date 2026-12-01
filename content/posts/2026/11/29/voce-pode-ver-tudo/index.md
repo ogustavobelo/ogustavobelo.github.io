@@ -1,6 +1,7 @@
 +++
 title = "Tudo pode ser visto"
 date = "2026-11-29T16:07:54-03:00"
+lasmod = "2026-12-01T23:07:54-03:00"
 draft = false
 tags = ["review", "filmes", "documentario"]
 description = "Nathan Fielder narra a prisão da CEO da Theranos em um documentário entre fatos, ficção e memórias."
@@ -25,6 +26,10 @@ Eu gosto de viajar sobre semântica e etimologia. Nathan, como comediante, tamb�
 
 {{< admonition spoiler "🚨 Área com spoilers 🚨" false >}}
 Confesso que não ficou claro pra mim o que aconteceu com Elizabeth Holmes. Não me entenda mal, eu acho que ela deve ser responsabilizada pelo que fez mas, impressionantemente, eu acredito que ela não entendeu a piada. Que ela tem alguma limitação para entender nuances semânticas. Também temos um marido tóxico que influencia até mesmo a maneira como ela bate uns ovos. Uma pessoa narcisista má-intencionada que mente descaradamente ao longo de todo o filme. O que fica difícil de captar é o quanto ela tem parte neste conluio.
+
+{{< admonition note "Edição pós-publicação (01/12/2026)" >}}
+Eu costumo não consumir nada sobre as obras antes de escrever as notas neste blog. Minha ideia é que a opinião seja a mais autêntica possível e todos os pensamentos aqui postados vieram originalmente da minha cabeça. Dito isto, eu não sabia quem era Nathan Fielder. Não tinha assistido as obras passadas (vou fazer isso, inclusive). Sabendo dessa informação minha opinião muda completamente. Elizabeth escolheu o Nathan (e isso fica documentado na obra) por conta do passado dele, da maneira que ele costumava dirigir as obras. De todos os diretores possíveis, eles escolheram o que tem o histórico de conseguir ENSAIAR qualquer coisa. Sabendo disso, ela estava má-intencionada.
+{{< /admonition >}}
 {{< /admonition >}}
 
 Nathan, enquanto personagem, logo fica claro que é um narrador não confiável. Ele mergulha de cabeça na vida daquelas pessoas, literalmente dormindo sob o mesmo teto, a ponto de ficar comprometido. O filme que ele começou a gravar, com as intenções que foram colocadas, vai mudando com o passar dos anos. O limiar entre as memórias, as gravações, a interpretação e o imaginário popular vai desaparecendo mas, incrivelmente, não deturpa a proposta da obra. Inclusive, de maneira muito corajosa, ele se permite questionar sobre isso, com uma versão poética da Elizabeth ficcional questionando o Nathan factual.
@@ -34,3 +39,4 @@ O filme tem mais de 3 horas mas para mim passou muito rápido. Eu conhecia a his
 {{< admonition spoiler "🚨 Área com spoilers 🚨" false >}}
 Confesso que terminei o filme com muita curiosidade em saber mais da versão dos pais de Elizabeth. Sei que o pai dela também já foi acusado de fraude no passado mas gostaria de ter ouvido o que ele tem a dizer sobre o passado da Elizabeth que foi abruptamente censurado pelo marido.
 {{< /admonition >}}
+
