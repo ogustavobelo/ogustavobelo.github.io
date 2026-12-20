@@ -1,7 +1,7 @@
 +++
 title = "Os imortais"
 date = "2026-12-12T15:35:09-03:00"
-draft = true
+draft = false
 tags = ["review", "leituras", "livros"]
 images = ["os-imortais.webp"]
 description = "Uma narrativa sobre multiplas espécies humanas convivendo ao mesmo tempo que mistura pesquisa e ficção, mas deixa o leito entre a curiosidade e o tédio."
