@@ -55,6 +55,11 @@ No texto sobre GTA 5, eu fiz uma lista de previsões e vou tentar destrinchá-la
 
 Achei muito massa a dinâmica de características para o grau de policiamento. Você precisa ser mais estratégico na maneira como planeja os assaltos para executá-los da maneira mais profissional possível. 
 
+{{< admonition spoiler "🚨 Área com spoilers 🚨" false >}}
+Eu curti muito a ideia de criar o "roubo perfeito". Tipo, você pode deixar um carro com troca de roupas estacionado algumas ruas depois. Você pode planejar a fuga para uma garagem de customização. Eu até planejei uma fuga para um estacionamento que tinha uma rampa...
+{{< /admonition >}}
+
+
 > Será que conseguiremos trabalhar por aplicativos?  
 > Será que falará de home-office ou pandemia?
 
@@ -67,10 +72,15 @@ Essa parte, não me lembro de nada especialmente direcionado neste aspecto. Tem 
 > Acredito também que as decisões alterariam a narrativa, algo que seria ainda mais importante para a história principal.
 
 {{< admonition spoiler "🚨 Área com spoilers 🚨" false >}}
-Isso foi legal. Temos algumas missões que isso impacta sutilmente o que já deixa divertido mas muda completamente o final. Eu optei por fazer o final Bonnie and Clyde e gostei bastante. Achei condizente com a história. Sempre que eles eram presos, existia uma pressão externa para "queima de arquivo". Todos os acordos terminavam em uma nova traição. Acho que dar fim aquela jornada deixando o Tommy com a família pareceu ser o final adequado.
+Isso foi legal. Temos algumas missões que isso impacta sutilmente o que já deixa divertido, por exemplo o roubo ao banco que tem como deixar a Nicole vida. Mas o ápice disso está em como você conduz os personagens ao longo de todo o jogo muda completamente o final. Eu optei por fazer o final Bonnie and Clyde e gostei bastante. Achei condizente com a história. Sempre que eles eram presos, existia uma pressão externa para "queima de arquivo". Todos os acordos terminavam em uma nova traição. Acho que dar fim aquela jornada deixando o Tommy com a família pareceu ser o final adequado.
 {{< /admonition >}}
 
 Tentei gastar alguns neurônios pensando em como seria o GTA 7 mas não consegui ir em nada além do que o 6 melhorado. Sabendo que ainda teremos algumas surpresas com o GTA Online, nem a linha de base da versão atual ainda foi definida mas uma coisa é certa, o próximo jogo terá um hype ainda mais elevado porque a Rockstar entregou novamente! Quem sabe, quando eu rejogar daqui alguns anos, consiga trazer suposições mais embasadas.
+
+{{< admonition spoiler "🚨 Área com spoilers 🚨" false >}}
+Por fim, abri um largo sorriso quando trouxeram o Niko Bellic. Consigo até imaginar que isso seja um gancho para a próxima obra.
+{{< /admonition >}}
+
 
  
 
